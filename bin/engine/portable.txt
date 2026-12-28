@@ -1,0 +1,1 @@
+Prism portable mode: settings and history are stored in the data folder next to prism.exe.

@@ -1,0 +1,61 @@
+from __future__ import annotations
+
+STRINGS: dict[str, dict[str, str]] = {
+    "tr": {
+        "app_title": "Muta — Yerel Dosya & Çark Stüdyosu",
+        "nav_home": "Ana Sayfa",
+        "nav_web": "Web'den İndir",
+        "nav_library": "Kitaplık",
+        "nav_settings": "Ayarlar",
+        "drop_title": "Bir dosya bırak veya seç",
+        "drop_hint": "Explorer'da sürüklerken kısayol tut (ESC anında iptal eder) · Ctrl+Space = Çark",
+        "pick_files": "Dosya Seç",
+        "paste_btn": "Yapıştır",
+        "float_shelf": "Yüzen Raf",
+        "wheel_convert": "Dönüştür",
+        "wheel_tools": "Araçlar",
+        "wheel_actions": "Dosya İşlemleri",
+        "ready": "Hazır.",
+        "web_title": "Web'den Medya İndir",
+        "web_sub": "Video, MP3 ses veya küçük resim indir · 8K'ya kadar kalite desteği (Ctrl+Shift+D)",
+        "web_find": "Medyayı Bul",
+        "web_paste": "Bağlantı Yapıştır",
+        "web_download": "İndir",
+        "settings_general": "Genel",
+        "settings_formats": "Biçimler",
+        "settings_compat": "Uyumluluk",
+        "settings_folders": "Klasörler",
+        "settings_about": "Hakkında",
+    },
+    "en": {
+        "app_title": "Muta — Local File & Wheel Studio",
+        "nav_home": "Home",
+        "nav_web": "Web Download",
+        "nav_library": "Library",
+        "nav_settings": "Settings",
+        "drop_title": "Drop a file or choose one",
+        "drop_hint": "Hold your shortcut while dragging in Explorer (ESC cancels instantly) · Ctrl+Space = Wheel",
+        "pick_files": "Choose Files",
+        "paste_btn": "Paste",
+        "float_shelf": "Float Shelf",
+        "wheel_convert": "Convert",
+        "wheel_tools": "Tools",
+        "wheel_actions": "File Actions",
+        "ready": "Ready.",
+        "web_title": "Download from Web",
+        "web_sub": "Download Video, MP3 audio, or Thumbnail · Up to 8K quality (Ctrl+Shift+D)",
+        "web_find": "Inspect Media",
+        "web_paste": "Paste Link",
+        "web_download": "Download",
+        "settings_general": "General",
+        "settings_formats": "Formats",
+        "settings_compat": "Compatibility",
+        "settings_folders": "Folders",
+        "settings_about": "About",
+    },
+}
+
+
+def t(key: str, lang: str = "tr") -> str:
+    table = STRINGS.get(lang, STRINGS["tr"])
+    return table.get(key, STRINGS["tr"].get(key, key))

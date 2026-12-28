@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "default_locale": "en",
+  "short_name": "Prism",
+  "version": "1.4.0",
+  "description": "__MSG_extensionDescription__",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Prism",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtfTU/A90cQiIUx4ON/8IrJBSa1GvB0IgBLhBBo2sm5QQbAiAucK7sZgMuG1ksrB+A/BPjLD8FPLP6MGFxNqyD78fHxp82v0/xnT/a9aFkGMj4sWN2rc1YUis0bQ3NMBYLqTeeEgNirZ0/U/PPcpyUX36xKYRkda/0TXH34nIvN5WfXrCpAcnJLT4EpHfGAn4A/6POyy6nXQoiGqBtqBnHwp6Vfnpm7iBgRU3dCnT5WzCJlcOHuBb4WWtxL749LrSeItsKyLFNmLQF0c2piZYuTecI5FuNs2diGgZNYVmCkDSMBDhje6+I8qE36Ggr3+LcWtrWmGup969i0jo0jNXxwIDAQAB",
+  "minimum_chrome_version": "116",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "downloads",
+    "nativeMessaging",
+    "cookies",
+    "storage",
+    "contextMenus",
+    "scripting",
+    "webRequest",
+    "webNavigation",
+    "alarms"
+  ]
+}

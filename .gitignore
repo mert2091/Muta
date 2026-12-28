@@ -1,0 +1,25 @@
+.venv/
+_ref/
+frontend/node_modules/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Download engine portable runtime data (SQLite DB, logs, ipc.json token)
+bin/engine/data/
+
+
+dist_out/
+dist_v*/
+build_v*/
+build_local/
+dist_local/
+build_brand/
+dist_brand/
+
